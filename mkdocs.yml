@@ -74,11 +74,9 @@ nav:
       - Monpa Community: community/monpa_community.md
       - Gongduk Community: community/gongduk_community.md
   - Resources:
-      - Methods: resources/methods.md
-      - Data & Materials: resources/data_materials.md
-      - Downloads: resources/downloads.md
+      - Data, Models & Tools: resources/data_models_tools.md
+      - Training & Workshop Materials: resources/training_workshop_materials.md
   - Outputs:
-      - Awards & Grants: outputs/awards_grants.md
       - Publications: outputs/publications.md
       - Talks & Posters: outputs/talks_posters.md
   - Project Updates:
