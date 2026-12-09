@@ -173,7 +173,7 @@ figure figcaption {
 }
 
 .md-social::before {
-  content: "Follow Lo-Rig on:";
+  content: "Find Lo-Rig on:";
   margin-right: 0.7rem;
   font-size: 0.72rem;
   color: #222;
