@@ -39,7 +39,7 @@ A day-long visit to the historic Punakha valley on Sunday, December 6th conclude
 The workshop was attended by 16 Bhutanese and 15 regional participants from a wide variety of linguistic, cultural, educational and professional backgrounds. The regional participants had come from Nepal (two males and two females), Bangladesh (two males and one female), and the Indian states of Nagaland (two females), Sikkim (two females), Manipur (one female), and Assam (three females). The Bhutanese participants (four females and 12 males) had come from educational institutions, government offices and speech communities in Trashigang, Zhemgang, Haa, Samtse, Paro, Thimphu, Sarpang, and Mongar districts. Similarly, the background of the participants was very diverse: there were linguistics students, graduates and postgraduates, community linguists and language revitalization practitioners, district cultural officers, teachers and lecturers in secondary and tertiary institutions, and researchers.
 
 <figure markdown>
-  ![Workshop participants gathered during the opening session](/assets/images/updates/20261210-first_ldd_workshop/DSC09540.JPG){ width="85%" }
+  ![Workshop participants gathered during the opening session](/assets/images/updates/20261210-first_ldd_workshop/DSC09540.JPG){ width="95%" }
   <figcaption>Dasho Dr Karma Ura with participants at the opening of the workshop.</figcaption>
 </figure>
 
@@ -95,7 +95,7 @@ The final certificate ceremony was graced by His Excellency Shri Sandeep Arya, A
 </figure>
 
 <figure markdown>
-  ![Workshop participants with Ambassador Sandeep Arya and Dasho Dr Karma Ura](/assets/images/updates/20261210-first_ldd_workshop/DSC02709.JPG){ width="85%" }
+  ![Workshop participants with Ambassador Sandeep Arya and Dasho Dr Karma Ura](/assets/images/updates/20261210-first_ldd_workshop/DSC02709.JPG){ width="95%" }
   <figcaption>Workshop participants with His Excellency Shri Sandeep Arya and Dasho Dr Karma Ura at the closing ceremony.</figcaption>
 </figure>
 
